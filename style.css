@@ -1,0 +1,390 @@
+/*
+    HERITAGE CAFE WEBSITE
+
+    Palette:
+    Emerald green: #075C43
+    Deep green:    #063D2E
+    Black:         #080B09
+    Warm cream:    #F5F0E5
+    Gold accent:   #C5A45B
+
+    Typography:
+    Headings: Georgia
+    Body: Arial
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #F5F0E5;
+    color: #080B09;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+}
+
+a {
+    color: inherit;
+}
+
+.navbar {
+    background-color: #080B09;
+    border-bottom: 2px solid #C5A45B;
+    position: sticky;
+    top: 0;
+    padding: 18px 20px;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.brand {
+    color: #C5A45B;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.nav-links a {
+    color: #F5F0E5;
+    padding: 8px;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #C5A45B;
+}
+
+.hero {
+    background-color: #063D2E;
+    color: #F5F0E5;
+    min-height: 55vh;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.eyebrow {
+    color: #C5A45B;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.dark-eyebrow {
+    color: #075C43;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #C5A45B;
+    color: #080B09;
+    padding: 14px 22px;
+    margin: 8px 5px 0 0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #F5F0E5;
+}
+
+.section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 20px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 38px;
+}
+
+.section-heading h2 {
+    color: #063D2E;
+    font-size: 32px;
+    margin-bottom: 14px;
+}
+
+.section-heading p {
+    line-height: 1.6;
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.about-layout h3 {
+    color: #075C43;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.about-layout p {
+    line-height: 1.7;
+    margin-bottom: 14px;
+}
+
+.about-note {
+    background-color: #063D2E;
+    border: 1px solid #C5A45B;
+    color: #F5F0E5;
+    padding: 30px;
+}
+
+.note-label {
+    color: #C5A45B;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.location-name {
+    color: #C5A45B;
+    font-family: Georgia, serif;
+    font-size: 30px;
+}
+
+.menu-section {
+    background-color: #080B09;
+    color: #F5F0E5;
+}
+
+.menu-inner {
+    max-width: 1100px;
+}
+
+.menu-section .section-heading h2 {
+    color: #C5A45B;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.menu-card {
+    background-color: #063D2E;
+    border: 1px solid #C5A45B;
+    padding: 22px;
+}
+
+.menu-card h3 {
+    color: #C5A45B;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.menu-card ul {
+    list-style-type: none;
+    margin-bottom: 22px;
+}
+
+.menu-card li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid #527568;
+    padding: 10px 0;
+    line-height: 1.4;
+}
+
+.menu-card li strong {
+    color: #F2D58A;
+    white-space: nowrap;
+}
+
+.menu-note {
+    color: #F2D58A;
+    text-align: center;
+    line-height: 1.6;
+    margin-top: 25px;
+}
+
+.gallery-message {
+    background-color: #063D2E;
+    border: 1px solid #C5A45B;
+    color: #F5F0E5;
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.gallery-message h3 {
+    color: #C5A45B;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.gallery-message p {
+    line-height: 1.6;
+}
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.gallery-item {
+    background-color: #063D2E;
+    border: 1px solid #C5A45B;
+    padding: 10px;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+}
+
+.gallery-item figcaption {
+    color: #F5F0E5;
+    padding: 12px 8px 5px 8px;
+    text-align: center;
+}
+
+.gallery-item:hover {
+    border-color: #075C43;
+}
+
+.contact-section {
+    background-color: #EAE3D4;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.contact-card {
+    background-color: #063D2E;
+    border: 1px solid #C5A45B;
+    color: #F5F0E5;
+    padding: 25px;
+}
+
+.contact-card h3 {
+    color: #C5A45B;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.contact-card p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.contact-card .phone-number {
+    color: #F2D58A;
+    font-weight: bold;
+}
+
+.text-link {
+    color: #F2D58A;
+    display: inline-block;
+    margin-top: 12px;
+}
+
+.contact-button {
+    margin-top: 12px;
+}
+
+.hours-note {
+    margin-top: 25px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.footer {
+    background-color: #080B09;
+    color: #F5F0E5;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer h2 {
+    color: #C5A45B;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    border-top: 1px solid #527568;
+    margin-top: 20px;
+    padding-top: 20px;
+    font-size: 13px;
+}
+
+@media (min-width: 768px) {
+    .nav-container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+    }
+}
